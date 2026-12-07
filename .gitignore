@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.DS_Store
+cookies.json
+user_data/
+
+wb_session.json
+wb_browser_profile/
+*browser_profile*/
+avito/*.json
